@@ -283,7 +283,7 @@ export default class Homepage extends React.Component<{}, {
                   Toàn bộ dữ liệu của hội đồng sẽ được lưu lên máy chủ, giúp bạn dễ dàng tiếp tục hoạt động của một phiên họp mới mà không cần nhập lại dữ liệu.
                 </p>
                 <p style={{ fontSize: '1.33em' }}>
-                  Ngoài ra, toàn bộ dữ liệu của bản tiếng Việt sẽ được lưu chung và đồng bộ hóa với máy chủ với phần mềm Muncoordinated gốc, nên bạn không cần phải nhập lại dữ liệu nếu muốn chuyển đổi về phiên bản gốc <i>(trừ phần quốc gia thành viên hội đồng, chúng mình sẽ cố gắng đồng bộ hóa. Phiên bản hoàn thiện sẽ ra mắt sớm thôi!)</i>.
+                  Ngoài ra, toàn bộ dữ liệu của bản tiếng Việt sẽ được lưu chung và đồng bộ hóa với máy chủ với phần mềm Muncoordinated gốc, nên bạn không cần phải nhập lại dữ liệu nếu muốn chuyển đổi về phiên bản gốc <i>(trừ phần quốc gia thành viên hội đồng, chúng mình sẽ cố gắng đồng bộ hóa.)</i>.
                 </p>
               </Grid.Column>
               <Grid.Column floated="right" width={8}>
@@ -315,7 +315,7 @@ export default class Homepage extends React.Component<{}, {
                   Toàn bộ tính năng của vi-Muncoordinated đều hoàn toàn miễn phí
                 </p>
                 <p style={{ fontSize: '1.33em' }}>
-                  Phần mềm này là phần mềm <a href="https://github.com/MaxwellBo/Muncoordinated-2">mã nguồn mở</a>, nên bạn hoàn toàn có thể điều chỉnh theo ý muốn
+                  Phần mềm này là phần mềm <a href="https://github.com/penny2k8/vi-Muncoordinated-2">mã nguồn mở</a>, nên bạn hoàn toàn có thể điều chỉnh theo ý muốn
                 </p>
                 <p style={{ fontSize: '1.33em' }}>
                   Ngoài ra, phần mềm đã được thiết kế lại, bổ sung và bỏ bớt một số tính năng không cần thiết, phục vụ nhu cầu sử dụng của cộng đồng MUN Việt Nam, đặc biệt dành cho các hội đồng sử dụng tiếng Việt.

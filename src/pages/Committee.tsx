@@ -16,7 +16,8 @@ import {
   Menu,
   Segment,
   SemanticICONS,
-  Sidebar
+  Sidebar,
+  Message
 } from 'semantic-ui-react';
 import Stats from './Stats';
 import Motions from './Motions';
@@ -381,7 +382,7 @@ export default class Committee extends React.Component<Props, State> {
 
   renderWelcome = () => {
     const { committee, committeeFref } = this.state;
-
+    const { committeeID } = this.props.match.params;
     return (
       <Container text style={{ padding: '1em 0em' }}>
         <Helmet>
@@ -425,7 +426,17 @@ export default class Committee extends React.Component<Props, State> {
             <Icon name="arrow right" />
           </Button>
         </Segment>
+          <Message>
+                <Message.Header>Về danh sách phát biểu chung</Message.Header>
+                  <p>
+                  Danh sách phát biểu chung (General Speakers' List) của các hội đồng được tạo trên <a 
+                    href="https://muncoordinated.io">Muncoordinated</a> sẽ được đặt là "General Speakers' List". 
+                    Khi sử dụng chúng, các bạn hãy đổi tên của <a 
+                    href={`/committees/${committeeID}/caucuses/gsl`} id="goToGSL">phiên thảo luận đó</a> thành "Danh sách phát biểu chung" thủ công nhé!
+                  </p>
+          </Message>
       </Container>
+      
     );
   }
 

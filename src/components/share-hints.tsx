@@ -49,17 +49,17 @@ export function CommitteeShareHint(props: {
       <Header size='medium'>Link chia sẻ hội đồng</Header>
       <CopyableText value={url}/>
 
-      <Divider hidden />
+      {/*<Divider hidden />
 
-      Với link này, các đại biểu của bạn sẽ có thể:
+         Với link này, các đại biểu của bạn sẽ có thể:
 
-      <VerboseShareCapabilities />
+      <VerboseShareCapabilities />*/}
       
     </Segment>
   );
 }
 
-export function ShareCapabilities() {
+/*export function ShareCapabilities() {
   return (
       <List bulleted>
         <List.Item>Tải lên file</List.Item>
@@ -69,7 +69,7 @@ export function ShareCapabilities() {
         <List.Item>Biểu quyết kiến nghị</List.Item>
       </List>
   )
-}
+}*/
 
 export function VerboseShareCapabilities() {
   return (

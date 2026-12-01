@@ -291,7 +291,7 @@ export default class Homepage extends React.Component<{}, {
                   bordered
                   rounded
                   fluid
-                  src="/promo.png"
+                  src="/promo_new.png"
                 />
               </Grid.Column>
             </Grid.Row>
@@ -327,7 +327,7 @@ export default class Homepage extends React.Component<{}, {
                   bordered
                   rounded
                   size="medium"
-                  src="/mobile6.png"
+                  src="/mobile6.jpg"
                 />
               </Grid.Column>
             </Grid.Row>

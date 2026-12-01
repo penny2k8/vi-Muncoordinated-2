@@ -16,7 +16,7 @@ import {
 } from 'semantic-ui-react';
 import { logClickCreateACommitteeButton, logClickLogInButton, logClickSignupButton } from '../modules/analytics';
 import Loading from '../components/Loading';
-import { ShareCapabilities } from '../components/share-hints';
+//import { ShareCapabilities } from '../components/share-hints';
 
 const HomepageMedia = createMedia({
   breakpoints: {
@@ -268,12 +268,12 @@ export default class Homepage extends React.Component<{}, {
             <Grid.Row>
               <Grid.Column width={8}>
                 <Header as="h3" style={{ fontSize: '2em' }}>Tính hợp tác cao</Header>
-                <p style={{ fontSize: '1.33em' }}>
+                {/* <p style={{ fontSize: '1.33em' }}>
                   Chỉ với một đường link, đại biểu có thể: <br />
                   <ShareCapabilities />
-                </p>
+                </p> */}
                 <p style={{ fontSize: '1.33em' }}>
-                  Toàn bộ thay đổi sẽ hiển thị theo thời gian thực. Nó giống như Google Docs dành cho MUN vậy!
+                  Toàn bộ thay đổi sẽ hiển thị và theo dõi được theo thời gian thực. Nó giống như Google Docs dành cho MUN vậy!
                 </p>
                 <p style={{ fontSize: '1.33em' }}>
                   Nhiều người có thể cùng quản lý một hội đồng lớn và sử dụng chung một tài khoản.
